@@ -1,0 +1,13 @@
+{
+  "name": "albelli-photobook-extractor",
+  "version": "1.0.0",
+  "description": "Extract an albelli / Albumprinter online photobook viewer to PDF",
+  "main": "extract.js",
+  "scripts": {
+    "extract": "node extract.js"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.48.0"
+  }
+}
